@@ -92,7 +92,7 @@ namespace SmartMatrix {
                     this.drawBitmap(bitmap, Xpos + (6 * letter), yoffset, 7, 8, colour, drawDirection.normal)
                 }
                 this.strip.show();
-                basic.pause(2000 / speed);
+                pause(2000 / speed);
                 this.strip.clear();
             }
         }
